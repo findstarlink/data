@@ -121,7 +121,7 @@ async function fetchLaunchOrbitalData(groupInfo) {
 
         let ommList = await res.json()
         if (!Array.isArray(ommList) || ommList.length < 2) {
-            console.log(`No launch orbital data (or too few entries) returned from ${dataUrl}, skipping this run!`)
+            console.log(`No launch orbital data (or too few entries) returned from ${dataUrl}, skipping this run!`, ommList)
             return null
         }
 
