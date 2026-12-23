@@ -4,7 +4,7 @@ const LAUNCH_API_URL = "https://ll.thespacedevs.com/2.3.0/launches/previous/?sea
 const LOCAL_SAT_DATA_JSON_FILE = 'sat-data.json'
 
 const ONE_HOUR = 60 * 60 * 1000
-const CHECK_TILL = 5 * ONE_HOUR // after launch
+const CHECK_TILL = 1200 * ONE_HOUR // after launch
 
 async function checkForLaunch(dataFile = LOCAL_SAT_DATA_JSON_FILE) {
     let res = await fetch(LAUNCH_API_URL)
