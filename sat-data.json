@@ -56,7 +56,7 @@
     "DATA_SOURCE": "SpaceX-E"
   },
             "stdMag": 5,
-            "noradId": "72001",
+            "noradId": "101374",
             "intDes": "2026-256",
             "dataUrl": "https://celestrak.org/NORAD/elements/supplemental/sup-gp.php?FILE=starlink-g31-2&FORMAT=json",
             "launchDate": "2026-11-13T22:47:36.000Z",
