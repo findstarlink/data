@@ -74,7 +74,9 @@ async function checkAndRegisterLaunchData(launchName, launchIntDes, launchDateTs
         return false
     }
 
-    let omm = launchOrbitalData.ommList[1] // the per-launch file has the STACK first, then the SINGLE object
+    // the per-launch file has the STACK first, then the SINGLE object. OR a SINGLE object
+    let ommIdx = launchOrbitalData.ommList.length > 1 ? 1 : 0
+    let omm = launchOrbitalData.ommList[ommIdx]
     let noradId = String(omm.NORAD_CAT_ID)
     let intDes = launchIntDes || omm.OBJECT_ID || null
 
