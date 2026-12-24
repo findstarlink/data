@@ -1,6 +1,37 @@
 {
     "satellites": [
         {
+            "name": "starlink426",
+            "title": "Starlink-426 (G31-2)",
+            "omm": {
+                "OBJECT_NAME": "STARLINK-G31-2 SINGLE",
+                "OBJECT_ID": "2026-256B",
+                "EPOCH": "2026-11-13T23:50:54.680006",
+                "MEAN_MOTION": 16.01471183,
+                "ECCENTRICITY": 0.0010282,
+                "INCLINATION": 30.5018,
+                "RA_OF_ASC_NODE": 174.4672,
+                "ARG_OF_PERICENTER": 3.3723,
+                "MEAN_ANOMALY": 350.2876,
+                "EPHEMERIS_TYPE": 0,
+                "CLASSIFICATION_TYPE": "C",
+                "NORAD_CAT_ID": 72001,
+                "ELEMENT_SET_NO": 0,
+                "REV_AT_EPOCH": 1,
+                "BSTAR": 0.0013916,
+                "MEAN_MOTION_DOT": 0.0084369,
+                "MEAN_MOTION_DDOT": 0,
+                "RMS": "0.208",
+                "DATA_SOURCE": "SpaceX-SV"
+            },
+            "stdMag": 5,
+            "noradId": "72001",
+            "intDes": "2026-256",
+            "dataUrl": "https://celestrak.org/NORAD/elements/supplemental/sup-gp.php?FILE=starlink-g31-2&FORMAT=json",
+            "launchDate": "2026-11-13T22:47:36.000Z",
+            "active": true
+        },
+        {
             "name": "starlink425",
             "title": "Starlink-425 (G31-3) (new)",
             "omm": {
